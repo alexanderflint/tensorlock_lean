@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Tensorlock.gram_encrypt",
+    "Tensorlock.exists_orthogonal_of_gram_eq",
+    "Tensorlock.haarKey_law_encrypt_eq_of_gram_eq",
+    "Tensorlock.haarKey_law_view_eq_of_gram_eq",
+    "Tensorlock.nonidentifiable_H0",
+    "Tensorlock.nonidentifiable_H1",
+    "Tensorlock.card_signal_sets_1176",
+    "Tensorlock.perturbation_floor",
+    "Tensorlock.oracle_law_key_independent",
+    "Tensorlock.ncard_answers_le"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
